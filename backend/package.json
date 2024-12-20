@@ -4,9 +4,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node dist/index.js",
-    "build": "tsc",
-    "dev": "nodemon src/index.ts"
+    "start": "node init && node dist/index.js",
+    "build": "node init && tsc",
+    "dev": "node init && nodemon src/index.ts"
   },
   "keywords": [],
   "author": "",
